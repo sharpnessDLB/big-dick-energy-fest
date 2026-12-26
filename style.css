@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+:root{color-scheme:dark;font-family:'DM Sans',sans-serif;background:#090909;color:#f5f0e8;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#292116 0,#090909 52%);min-height:100vh}
+.shell{width:min(900px,100%);margin:auto;padding:34px 20px 60px}
+header{text-align:center;padding:35px 0 42px;border-bottom:1px solid #55442b}
+.eyebrow{letter-spacing:.24em;color:#c7a56a;font-size:11px;font-weight:700}
+h1{font-family:'Playfair Display',serif;font-size:clamp(34px,8vw,66px);line-height:1.04;letter-spacing:.015em;margin:18px 0;color:#e7c98e;text-shadow:0 3px 30px #9b6b2b55}
+.sub,.muted{color:#aaa}
+.panel{background:linear-gradient(145deg,#191714,#101010);border:1px solid #4b3b26;border-radius:15px;padding:22px;margin:18px 0;box-shadow:0 12px 40px #0005}
+h2{font-family:'Playfair Display',serif;font-size:25px;margin:0 0 16px}
+.auth{max-width:480px;margin:28px auto}
+form{display:grid;gap:12px}
+input{width:100%;padding:14px;border:1px solid #5b4b36;border-radius:9px;background:#090909;color:#fff;font:inherit}
+button{border:0;border-radius:9px;padding:12px 16px;background:linear-gradient(110deg,#c59b56,#f0d49c);color:#17120b;font:600 14px inherit;cursor:pointer}
+button:disabled{opacity:.45;cursor:not-allowed}
+.link{background:transparent;color:#d9bd8b;width:100%;margin-top:8px}
+.secondary{background:#29251f;color:#eee}
+.account,.candidate,.nom-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.notice{padding:14px;border:1px solid #9a7946;border-radius:10px;background:#211b12;color:#f0d49c;margin:18px 0;overflow-wrap:anywhere}
+.section-title{margin:44px 0 16px}
+.section-title h2{margin-top:6px}
+.nomination h3{font-size:20px;margin:0}
+.nom-head{margin-bottom:18px;align-items:flex-start}
+.open,.closed{font-size:9px;letter-spacing:.12em;border:1px solid #8e713f;padding:6px 8px;border-radius:30px;color:#d8b779;white-space:nowrap}
+.closed{color:#999;border-color:#555}
+.candidate{padding:12px 0;border-top:1px solid #332b20}
+.candidate button{padding:9px 13px}
+footer{text-align:center;color:#76684f;font-size:11px;letter-spacing:.15em;margin-top:55px}
+code{display:block;background:#080808;border:1px solid #423725;padding:10px;border-radius:7px;margin:8px 0;overflow-wrap:anywhere}
+@media(max-width:520px){.shell{padding:18px 14px 40px}.panel{padding:17px}.nom-head{display:block}.nom-head span{display:inline-block;margin-top:10px}.candidate{align-items:flex-start}.candidate button{padding:8px;font-size:12px}}
